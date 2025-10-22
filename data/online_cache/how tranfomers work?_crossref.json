@@ -1,0 +1,2994 @@
+{
+  "facets": {},
+  "total-results": 1260030,
+  "items": [
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            11
+          ]
+        ],
+        "date-time": "2024-09-11T04:50:36Z",
+        "timestamp": 1726030236458
+      },
+      "edition-number": "1",
+      "reference-count": 0,
+      "publisher": "Routledge",
+      "isbn-type": [
+        {
+          "type": "electronic",
+          "value": "9780429268151"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2019,
+            3,
+            15
+          ]
+        ]
+      },
+      "DOI": "10.4324/9780429268151-7",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2019,
+            5,
+            28
+          ]
+        ],
+        "date-time": "2019-05-28T16:02:41Z",
+        "timestamp": 1559059361000
+      },
+      "page": "137-160",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Work Has Changed, How Work Changes"
+      ],
+      "prefix": "10.4324",
+      "author": [
+        {
+          "given": "Chris",
+          "family": "Tilly",
+          "sequence": "first",
+          "affiliation": []
+        },
+        {
+          "given": "Charles",
+          "family": "Tilly",
+          "sequence": "additional",
+          "affiliation": []
+        }
+      ],
+      "member": "301",
+      "container-title": [
+        "Work Under Capitalism"
+      ],
+      "language": "en",
+      "deposited": {
+        "date-parts": [
+          [
+            2021,
+            4,
+            4
+          ]
+        ],
+        "date-time": "2021-04-04T00:43:59Z",
+        "timestamp": 1617497039000
+      },
+      "score": 17.271164,
+      "resource": {
+        "primary": {
+          "URL": "https://www.taylorfrancis.com/books/9781000002225/chapters/10.4324/9780429268151-7"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            3,
+            15
+          ]
+        ]
+      },
+      "ISBN": [
+        "9780429268151"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.4324/9780429268151-7",
+      "published": {
+        "date-parts": [
+          [
+            2019,
+            3,
+            15
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            9,
+            17
+          ]
+        ],
+        "date-time": "2025-09-17T16:43:09Z",
+        "timestamp": 1758127389700,
+        "version": "3.37.3"
+      },
+      "reference-count": 15,
+      "publisher": "Wiley",
+      "issue": "4",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                11,
+                29
+              ]
+            ],
+            "date-time": "2018-11-29T00:00:00Z",
+            "timestamp": 1543449600000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "funder": [
+        {
+          "name": "Private donors"
+        },
+        {
+          "name": "Tusk Trust"
+        },
+        {
+          "name": "Wild Entrust"
+        },
+        {
+          "name": "Self funded"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "onlinelibrary.wiley.com"
+        ],
+        "crossmark-restriction": true
+      },
+      "short-container-title": [
+        "Afr J Ecol"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            12
+          ]
+        ]
+      },
+      "abstract": "<jats:title>Abstract</jats:title><jats:p>Camera traps are very widely used to monitor the presence of animals and record their behaviour. Setting them up properly enhances their performance and data yield. The paper describes how camera traps work and gives basic advice on camera selection, setting up camera traps for various purposes, protecting them from animals, keeping them working and troubleshooting. A camera trap's capture of a still image or video is triggered by a passive infrared detector that responds when something hotter or colder than the background moves in its detection zone. Target detection is camera traps\u2019 weak point, and they need to be set up so that animals move across their detection zone rather than towards or away from the camera. Short trigger and recovery times are preferred. After dark, camera traps illuminate the subject with infrared light that is difficult for animals to see, or white light if colour images are required. During the day, stills and video are captured in colour, and at night in monochrome under infrared, or in colour with white illumination. Where cameras need to be sited depends on study design. Camera performance is sensitive to the height and angle that they are mounted at; maximum detections come from cameras just below the target's shoulder height, aimed horizontally. To avoid large numbers of false triggers, trim vegetation in the detection zone that might be moved by the wind. Keep cameras clean and change batteries frequently.</jats:p>",
+      "DOI": "10.1111/aje.12563",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2018,
+            11,
+            29
+          ]
+        ],
+        "date-time": "2018-11-29T12:14:53Z",
+        "timestamp": 1543493693000
+      },
+      "page": "702-709",
+      "update-policy": "https://doi.org/10.1002/crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 55,
+      "title": [
+        "How camera traps work and how to work them"
+      ],
+      "prefix": "10.1111",
+      "volume": "56",
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-0129-9468",
+          "authenticated-orcid": false,
+          "given": "Peter J.",
+          "family": "Apps",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Botswana Predator Conservation Trust Maun Botswana"
+            }
+          ]
+        },
+        {
+          "given": "John Weldon",
+          "family": "McNutt",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "Botswana Predator Conservation Trust Maun Botswana"
+            }
+          ]
+        }
+      ],
+      "member": "311",
+      "published-online": {
+        "date-parts": [
+          [
+            2018,
+            11,
+            29
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "e_1_2_9_2_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/acv.12214"
+        },
+        {
+          "key": "e_1_2_9_3_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/aje.12573"
+        },
+        {
+          "key": "e_1_2_9_4_1",
+          "first-page": "9",
+          "article-title": "Camera trap records of groups of ten and eleven Honey Badgers Mellivora capensis in northern Botswana",
+          "volume": "56",
+          "author": "Apps P.",
+          "year": "2018",
+          "journal-title": "Small Carnivore Conservation"
+        },
+        {
+          "key": "e_1_2_9_5_1",
+          "unstructured": "Apps P. J.(2016).A realistic reproducible and rigorous test for wildlife camera trap performance. Camera trap comparisons second round 2. Retrieved fromhttps://www.researchgate.net/project/A-realistic-reproducible-and-rigorous-test-for-wildlife-camera-trap-performance"
+        },
+        {
+          "key": "e_1_2_9_6_1",
+          "first-page": "189",
+          "volume-title": "Camera trapping for wildlife management and research",
+          "author": "Ballard G.",
+          "year": "2014"
+        },
+        {
+          "key": "e_1_2_9_7_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/jwmg.902"
+        },
+        {
+          "key": "e_1_2_9_8_1",
+          "unstructured": "Gabay J.(2012).Design considerations when using passive Infrared sensors for motion detectors. Retrieved fromhttps://www.digikey.com/en/articles/techzone/2012/mar/design-considerations-when-using-passive-infrared-sensors-for-motion-detectors"
+        },
+        {
+          "key": "e_1_2_9_9_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1371/journal.pone.0110832"
+        },
+        {
+          "volume-title": "An introduction to camera trapping for wildlife surveys in Australia",
+          "year": "2012",
+          "author": "Meek P. D.",
+          "key": "e_1_2_9_10_1"
+        },
+        {
+          "issue": "2",
+          "key": "e_1_2_9_11_1",
+          "first-page": "148",
+          "article-title": "Which camera trap type and how many do I need? A review of camera features and study designs for a range of wildlife research applications",
+          "volume": "24",
+          "author": "Rovero F.",
+          "year": "2013",
+          "journal-title": "Hystrix"
+        },
+        {
+          "key": "e_1_2_9_12_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1111/j.2041-210X.2011.00094.x"
+        },
+        {
+          "volume-title": "Camera trapping for conservation: A guide to best practices",
+          "year": "2017",
+          "author": "Wearn O. R.",
+          "key": "e_1_2_9_13_1"
+        },
+        {
+          "key": "e_1_2_9_14_1",
+          "doi-asserted-by": "crossref",
+          "unstructured": "Wegge P. Pokheral C. P. &Jnawali S. R.(2004).Effects of trapping effort and trap shyness on estimates of tiger abundance from camera trap studies(pp. 251\u2013256). In Animal Conservation forum vol. 7 no. 3 Cambridge University Press.",
+          "DOI": "10.1017/S1367943004001441"
+        },
+        {
+          "key": "e_1_2_9_15_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1002/rse2.20"
+        },
+        {
+          "key": "e_1_2_9_16_1",
+          "doi-asserted-by": "publisher",
+          "DOI": "10.1109/JSEN.2009.2039792"
+        }
+      ],
+      "container-title": [
+        "African Journal of Ecology"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1111%2Faje.12563",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://onlinelibrary.wiley.com/doi/pdf/10.1111/aje.12563",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            9,
+            14
+          ]
+        ],
+        "date-time": "2023-09-14T09:26:24Z",
+        "timestamp": 1694683584000
+      },
+      "score": 16.377993,
+      "resource": {
+        "primary": {
+          "URL": "https://onlinelibrary.wiley.com/doi/10.1111/aje.12563"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            11,
+            29
+          ]
+        ]
+      },
+      "references-count": 15,
+      "journal-issue": {
+        "issue": "4",
+        "published-print": {
+          "date-parts": [
+            [
+              2018,
+              12
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1111/aje.12563"
+      ],
+      "URL": "https://doi.org/10.1111/aje.12563",
+      "archive": [
+        "Portico"
+      ],
+      "ISSN": [
+        "0141-6707",
+        "1365-2028"
+      ],
+      "issn-type": [
+        {
+          "type": "print",
+          "value": "0141-6707"
+        },
+        {
+          "type": "electronic",
+          "value": "1365-2028"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            11,
+            29
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "2018-05-02",
+          "order": 0,
+          "name": "received",
+          "label": "Received",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        },
+        {
+          "value": "2018-09-18",
+          "order": 1,
+          "name": "accepted",
+          "label": "Accepted",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        },
+        {
+          "value": "2018-11-29",
+          "order": 2,
+          "name": "published",
+          "label": "Published",
+          "group": {
+            "name": "publication_history",
+            "label": "Publication History"
+          }
+        }
+      ]
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            29
+          ]
+        ],
+        "date-time": "2023-06-29T18:40:03Z",
+        "timestamp": 1688064003358
+      },
+      "reference-count": 0,
+      "publisher": "American Association of Physics Teachers (AAPT)",
+      "issue": "6",
+      "content-domain": {
+        "domain": [
+          "pubs.aip.org"
+        ],
+        "crossmark-restriction": true
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1994,
+            9,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1119/1.2344037",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2006,
+            9,
+            28
+          ]
+        ],
+        "date-time": "2006-09-28T15:39:17Z",
+        "timestamp": 1159457957000
+      },
+      "page": "360-361",
+      "update-policy": "http://dx.doi.org/10.1063/aip-crossmark-policy-page",
+      "source": "Crossref",
+      "is-referenced-by-count": 1,
+      "title": [
+        "How things work"
+      ],
+      "prefix": "10.1119",
+      "volume": "32",
+      "member": "3",
+      "container-title": [
+        "The Physics Teacher"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/32/6/360/11900371/360_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/32/6/360/11900371/360_1_online.pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            29
+          ]
+        ],
+        "date-time": "2023-06-29T18:21:03Z",
+        "timestamp": 1688062863000
+      },
+      "score": 16.04021,
+      "resource": {
+        "primary": {
+          "URL": "https://pubs.aip.org/pte/article/32/6/360/272110/How-things-work"
+        }
+      },
+      "editor": [
+        {
+          "given": "H. Richard",
+          "family": "Crane",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Physics, University of Michigan, Ann Arbor, Michigan 48109"
+            }
+          ]
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1994,
+            9,
+            1
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "6",
+        "published-print": {
+          "date-parts": [
+            [
+              1994,
+              9,
+              1
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1119/1.2344037",
+      "ISSN": [
+        "0031-921X",
+        "1943-4928"
+      ],
+      "issn-type": [
+        {
+          "value": "0031-921X",
+          "type": "print"
+        },
+        {
+          "value": "1943-4928",
+          "type": "electronic"
+        }
+      ],
+      "published-other": {
+        "date-parts": [
+          [
+            1994,
+            9
+          ]
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            1994,
+            9,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            2
+          ]
+        ],
+        "date-time": "2022-04-02T07:27:48Z",
+        "timestamp": 1648884468230
+      },
+      "reference-count": 16,
+      "publisher": "Elsevier BV",
+      "issue": "1",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                1992,
+                1,
+                1
+              ]
+            ],
+            "date-time": "1992-01-01T00:00:00Z",
+            "timestamp": 694224000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Futures"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1992,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1016/0016-3287(92)90045-h",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2002,
+            10,
+            11
+          ]
+        ],
+        "date-time": "2002-10-11T14:16:11Z",
+        "timestamp": 1034345771000
+      },
+      "page": "23-36",
+      "source": "Crossref",
+      "is-referenced-by-count": 5,
+      "title": [
+        "How much work?"
+      ],
+      "prefix": "10.1016",
+      "volume": "24",
+      "author": [
+        {
+          "given": "Christer",
+          "family": "Sanne",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB1",
+          "series-title": "Hur mycket arbete beh\u00f6vs?",
+          "author": "Sanne",
+          "year": "1989"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB2",
+          "series-title": "Longer or shorter working hours? Employees' views",
+          "volume": "70",
+          "year": "1991"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB3",
+          "series-title": "Die neue Un\u00fcbersichtlichkeit",
+          "author": "Habermas",
+          "year": "1985"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB4",
+          "series-title": "Wage Labour as Social Order and Ideology",
+          "author": "Christensen",
+          "year": "1984"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB5",
+          "series-title": "Farewell to the Working Class",
+          "author": "Gorz",
+          "year": "1982"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB6",
+          "series-title": "Social Innovation and the Division of Labour",
+          "author": "Gershuny",
+          "year": "1983"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB7_1",
+          "series-title": "The Future Impact of Automation on Workers",
+          "author": "Leontieff",
+          "year": "1986"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB7_2",
+          "series-title": "Technology and the American Economic Transition: Choices for the Future",
+          "author": "Office of Technology Assessment",
+          "year": "1988"
+        },
+        {
+          "issue": "1",
+          "key": "10.1016/0016-3287(92)90045-H_BIB9",
+          "doi-asserted-by": "crossref",
+          "first-page": "71",
+          "DOI": "10.1177/003232928501400103",
+          "article-title": "Postindustrial development and the obsolescence of economic categories",
+          "volume": "14",
+          "author": "Block",
+          "year": "1985",
+          "journal-title": "Politics and Society"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB10",
+          "unstructured": "Source reference from EC not available."
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB11",
+          "unstructured": "These questions all appear in a survey from 1988 presented by the government Committee on Working Time (Stockholm, \u2018Arbetstidskommitt\u00e9n\u2019, SOU,53,1989)."
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB12",
+          "series-title": "Longer or shorter working hours? Employees' views",
+          "volume": "70",
+          "year": "1991"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB14_1",
+          "series-title": "Working Paper 10",
+          "article-title": "Poverty, living standards and family well-being",
+          "author": "Rainwater",
+          "year": "1972"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB14_2",
+          "first-page": "3",
+          "article-title": "Does money buy happiness?",
+          "volume": "30",
+          "author": "Easterlin",
+          "year": "1973",
+          "journal-title": "Public Interest"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB15",
+          "series-title": "One-dimensional Man. Studies in the Ideology of Advanced Industrial Society",
+          "author": "Marcuse",
+          "year": "1964"
+        },
+        {
+          "key": "10.1016/0016-3287(92)90045-H_BIB16_1",
+          "series-title": "The Theory of Need in Marx",
+          "author": "Heller",
+          "year": "1976"
+        }
+      ],
+      "container-title": [
+        "Futures"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:001632879290045H?httpAccept=text/xml",
+          "content-type": "text/xml",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://api.elsevier.com/content/article/PII:001632879290045H?httpAccept=text/plain",
+          "content-type": "text/plain",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            4,
+            11
+          ]
+        ],
+        "date-time": "2019-04-11T03:20:15Z",
+        "timestamp": 1554952815000
+      },
+      "score": 16.04021,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/001632879290045H"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1992,
+            1
+          ]
+        ]
+      },
+      "references-count": 16,
+      "journal-issue": {
+        "issue": "1",
+        "published-print": {
+          "date-parts": [
+            [
+              1992,
+              1
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "001632879290045H"
+      ],
+      "URL": "https://doi.org/10.1016/0016-3287(92)90045-h",
+      "ISSN": [
+        "0016-3287"
+      ],
+      "issn-type": [
+        {
+          "value": "0016-3287",
+          "type": "print"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1992,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            11
+          ]
+        ],
+        "date-time": "2024-09-11T08:30:41Z",
+        "timestamp": 1726043441835
+      },
+      "edition-number": "2",
+      "reference-count": 1,
+      "publisher": "CRC Press",
+      "isbn-type": [
+        {
+          "type": "electronic",
+          "value": "9781315275192"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            8
+          ]
+        ]
+      },
+      "DOI": "10.1201/b15077-2",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2019,
+            9,
+            4
+          ]
+        ],
+        "date-time": "2019-09-04T16:18:17Z",
+        "timestamp": 1567613897000
+      },
+      "page": "28-61",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Reactors Work"
+      ],
+      "prefix": "10.1201",
+      "author": [
+        {
+          "given": "Geoffrey F.",
+          "family": "Hewitt",
+          "sequence": "first",
+          "affiliation": []
+        },
+        {
+          "given": "John G.",
+          "family": "Collier",
+          "sequence": "additional",
+          "affiliation": []
+        }
+      ],
+      "member": "301",
+      "reference": [
+        {
+          "key": "ref2",
+          "unstructured": "Dent, K.H. , et al. (1982). \u201cStatus of Gas Cooled Reactors in the UK.\u201d In Gas-Cooled Reactors Today, Proceedings of a Conference, Bristol, September 20\u201324, 1982, vol. 3, 247\u2013258. British Nuclear Energy Society, London, 830 pp."
+        }
+      ],
+      "container-title": [
+        "Introduction to Nuclear Power"
+      ],
+      "language": "en",
+      "deposited": {
+        "date-parts": [
+          [
+            2020,
+            10,
+            14
+          ]
+        ],
+        "date-time": "2020-10-14T20:12:02Z",
+        "timestamp": 1602706322000
+      },
+      "score": 16.04021,
+      "resource": {
+        "primary": {
+          "URL": "https://www.taylorfrancis.com/books/9781482221329/chapters/10.1201/b15077-2"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            8
+          ]
+        ]
+      },
+      "ISBN": [
+        "9781315275192"
+      ],
+      "references-count": 1,
+      "URL": "https://doi.org/10.1201/b15077-2",
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            10,
+            8
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2023,
+            9,
+            24
+          ]
+        ],
+        "date-time": "2023-09-24T04:02:35Z",
+        "timestamp": 1695528155628
+      },
+      "reference-count": 0,
+      "publisher": "American Geophysical Union (AGU)",
+      "issue": "44",
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2011,
+                6,
+                3
+              ]
+            ],
+            "date-time": "2011-06-03T00:00:00Z",
+            "timestamp": 1307059200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 7885,
+          "URL": "http://onlinelibrary.wiley.com/termsAndConditions#vor"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "EoS Transactions"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            1989,
+            10,
+            31
+          ]
+        ]
+      },
+      "abstract": "<jats:p>Volcanism and associated plutonism have been dominant geologic processes from the earliest beginnings of our planet. Indeed, more than 80% of the Earth's surface is now, or originally was, of magmatic origin, and the distribution of volcanoes, past and present, reflects mantle and crustal dynamics within a context of plate tectonics. In recent decades, increasing attention has been paid to the study of the role of volcanism in global climate change. It is hardly surprising that since the flowering of the natural sciences in the 19th century, the question of how volcanoes work has been and remains one of the most fascinating and fundamental questions to challenge Earth scientists.</jats:p>",
+      "DOI": "10.1029/89eo00343",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2006,
+            10,
+            19
+          ]
+        ],
+        "date-time": "2006-10-19T18:20:07Z",
+        "timestamp": 1161282007000
+      },
+      "page": "1453-1453",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Volcanoes Work"
+      ],
+      "prefix": "10.1029",
+      "volume": "70",
+      "author": [
+        {
+          "family": "Anonymous",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "13",
+      "published-online": {
+        "date-parts": [
+          [
+            2011,
+            6,
+            3
+          ]
+        ]
+      },
+      "container-title": [
+        "Eos, Transactions American Geophysical Union"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://api.wiley.com/onlinelibrary/tdm/v1/articles/10.1029%2F89EO00343",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "text-mining"
+        },
+        {
+          "URL": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/89EO00343",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            9,
+            23
+          ]
+        ],
+        "date-time": "2023-09-23T14:25:41Z",
+        "timestamp": 1695479141000
+      },
+      "score": 16.04021,
+      "resource": {
+        "primary": {
+          "URL": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/89EO00343"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1989,
+            10,
+            31
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "44",
+        "published-print": {
+          "date-parts": [
+            [
+              1989,
+              10,
+              31
+            ]
+          ]
+        }
+      },
+      "alternative-id": [
+        "10.1029/89EO00343"
+      ],
+      "URL": "https://doi.org/10.1029/89eo00343",
+      "archive": [
+        "Portico"
+      ],
+      "ISSN": [
+        "0096-3941",
+        "2324-9250"
+      ],
+      "issn-type": [
+        {
+          "value": "0096-3941",
+          "type": "print"
+        },
+        {
+          "value": "2324-9250",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            1989,
+            10,
+            31
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2022,
+            3,
+            30
+          ]
+        ],
+        "date-time": "2022-03-30T20:51:42Z",
+        "timestamp": 1648673502515
+      },
+      "reference-count": 0,
+      "publisher": "American Library Association",
+      "issue": "02",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "short-container-title": [
+        "Choice Reviews Online"
+      ],
+      "published-print": {
+        "date-parts": [
+          [
+            2010,
+            10,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.5860/choice.48-0756",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2013,
+            1,
+            24
+          ]
+        ],
+        "date-time": "2013-01-24T09:13:05Z",
+        "timestamp": 1359018785000
+      },
+      "page": "48-0756-48-0756",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How plays work"
+      ],
+      "prefix": "10.5860",
+      "volume": "48",
+      "member": "3932",
+      "container-title": [
+        "Choice Reviews Online"
+      ],
+      "language": "en",
+      "deposited": {
+        "date-parts": [
+          [
+            2016,
+            8,
+            11
+          ]
+        ],
+        "date-time": "2016-08-11T22:07:59Z",
+        "timestamp": 1470953279000
+      },
+      "score": 16.037354,
+      "resource": {
+        "primary": {
+          "URL": "http://choicereviews.org/review/10.5860/CHOICE.48-0756"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2010,
+            10,
+            1
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "02",
+        "published-print": {
+          "date-parts": [
+            [
+              2010,
+              10,
+              1
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.5860/choice.48-0756",
+      "ISSN": [
+        "0009-4978",
+        "1523-8253"
+      ],
+      "issn-type": [
+        {
+          "value": "0009-4978",
+          "type": "print"
+        },
+        {
+          "value": "1523-8253",
+          "type": "electronic"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2010,
+            10,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            11
+          ]
+        ],
+        "date-time": "2024-09-11T16:37:38Z",
+        "timestamp": 1726072658244
+      },
+      "edition-number": "0",
+      "reference-count": 0,
+      "publisher": "Garland Science",
+      "isbn-type": [
+        {
+          "type": "electronic",
+          "value": "9780429061844"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "DOI": "10.1201/9781136665493",
+      "type": "book",
+      "created": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            4
+          ]
+        ],
+        "date-time": "2018-09-04T17:22:25Z",
+        "timestamp": 1536081745000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 18,
+      "title": [
+        "How Proteins Work"
+      ],
+      "prefix": "10.1201",
+      "author": [
+        {
+          "given": "Michael",
+          "family": "Williamson",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "301",
+      "published-online": {
+        "date-parts": [
+          [
+            2012,
+            3,
+            26
+          ]
+        ]
+      },
+      "language": "en",
+      "deposited": {
+        "date-parts": [
+          [
+            2021,
+            4,
+            11
+          ]
+        ],
+        "date-time": "2021-04-11T00:41:15Z",
+        "timestamp": 1618101675000
+      },
+      "score": 16.037354,
+      "resource": {
+        "primary": {
+          "URL": "https://www.taylorfrancis.com/books/9781136665493"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            3,
+            26
+          ]
+        ]
+      },
+      "ISBN": [
+        "9780429061844"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.1201/9781136665493",
+      "published": {
+        "date-parts": [
+          [
+            2012,
+            3,
+            26
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            26
+          ]
+        ],
+        "date-time": "2025-03-26T19:51:33Z",
+        "timestamp": 1743018693930,
+        "version": "3.40.3"
+      },
+      "publisher-location": "Berlin, Heidelberg",
+      "reference-count": 4,
+      "publisher": "Springer Berlin Heidelberg",
+      "isbn-type": [
+        {
+          "type": "print",
+          "value": "9783662642245"
+        },
+        {
+          "type": "electronic",
+          "value": "9783662642252"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2022-01-01T00:00:00Z",
+            "timestamp": 1640995200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "DOI": "10.1007/978-3-662-64225-2_9",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            28
+          ]
+        ],
+        "date-time": "2022-01-28T22:03:18Z",
+        "timestamp": 1643407398000
+      },
+      "page": "121-128",
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How We Work"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "Gerhard",
+          "family": "Gr\u00fcnder",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            1,
+            28
+          ]
+        ]
+      },
+      "reference": [
+        {
+          "key": "9_CR1",
+          "unstructured": "Gratton L (2011) The shift. The future of work is already here. Harper Collins, London"
+        },
+        {
+          "key": "9_CR2",
+          "volume-title": "The 100-year life",
+          "author": "L Gratton",
+          "year": "2016",
+          "unstructured": "Gratton L, Scott A (2016) The 100-year life. Bloomsbury, London"
+        },
+        {
+          "key": "9_CR3",
+          "doi-asserted-by": "publisher",
+          "first-page": "1007",
+          "DOI": "10.1037/0022-3514.79.6.1007",
+          "volume": "79",
+          "author": "JM Twenge",
+          "year": "2000",
+          "unstructured": "Twenge JM (2000) The age of anxiety? Birth cohort change in anxiety and neuroticism, 1952\u20131993. J Pers Soc Psychol 79:1007\u20131021",
+          "journal-title": "J Pers Soc Psychol"
+        },
+        {
+          "key": "9_CR4",
+          "doi-asserted-by": "publisher",
+          "first-page": "145",
+          "DOI": "10.1016/j.cpr.2009.10.005",
+          "volume": "30",
+          "author": "JM Twenge",
+          "year": "2010",
+          "unstructured": "Twenge JM, Gentile B, DeWall CN et al (2010) Birth cohort increases in psychopathology among young Americans, 1938\u20132007: a cross-temporal meta-analysis of the MMPI. Clin Psychol Rev 30:145\u2013154",
+          "journal-title": "Clin Psychol Rev"
+        }
+      ],
+      "container-title": [
+        "How Do We Want to Live?"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/978-3-662-64225-2_9",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2022,
+            5,
+            6
+          ]
+        ],
+        "date-time": "2022-05-06T04:12:44Z",
+        "timestamp": 1651810364000
+      },
+      "score": 16.036894,
+      "resource": {
+        "primary": {
+          "URL": "https://link.springer.com/10.1007/978-3-662-64225-2_9"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "ISBN": [
+        "9783662642245",
+        "9783662642252"
+      ],
+      "references-count": 4,
+      "URL": "https://doi.org/10.1007/978-3-662-64225-2_9",
+      "published": {
+        "date-parts": [
+          [
+            2022
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "28 January 2022",
+          "order": 1,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ChapterHistory",
+            "label": "Chapter History"
+          }
+        }
+      ]
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            9,
+            10
+          ]
+        ],
+        "date-time": "2024-09-10T18:40:31Z",
+        "timestamp": 1725993631219
+      },
+      "publisher-location": "Berkeley, CA",
+      "reference-count": 0,
+      "publisher": "Apress",
+      "isbn-type": [
+        {
+          "type": "print",
+          "value": "9781484239841"
+        },
+        {
+          "type": "electronic",
+          "value": "9781484239858"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2018,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2018-01-01T00:00:00Z",
+            "timestamp": 1514764800000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "http://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "DOI": "10.1007/978-1-4842-3985-8_1",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            27
+          ]
+        ],
+        "date-time": "2018-09-27T10:27:00Z",
+        "timestamp": 1538044020000
+      },
+      "page": "1-10",
+      "update-policy": "http://dx.doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 1,
+      "title": [
+        "How Startups Work"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "Tony",
+          "family": "Jing",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            28
+          ]
+        ]
+      },
+      "container-title": [
+        "Hacking Product Design"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "http://link.springer.com/content/pdf/10.1007/978-1-4842-3985-8_1",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2018,
+            9,
+            27
+          ]
+        ],
+        "date-time": "2018-09-27T10:27:01Z",
+        "timestamp": 1538044021000
+      },
+      "score": 16.036894,
+      "resource": {
+        "primary": {
+          "URL": "http://link.springer.com/10.1007/978-1-4842-3985-8_1"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      },
+      "ISBN": [
+        "9781484239841",
+        "9781484239858"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.1007/978-1-4842-3985-8_1",
+      "published": {
+        "date-parts": [
+          [
+            2018
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            30
+          ]
+        ],
+        "date-time": "2023-06-30T01:40:04Z",
+        "timestamp": 1688089204451
+      },
+      "reference-count": 0,
+      "publisher": "American Association of Physics Teachers (AAPT)",
+      "issue": "9",
+      "content-domain": {
+        "domain": [
+          "pubs.aip.org"
+        ],
+        "crossmark-restriction": true
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1989,
+            12,
+            1
+          ]
+        ]
+      },
+      "DOI": "10.1119/1.2342917",
+      "type": "journal-article",
+      "created": {
+        "date-parts": [
+          [
+            2006,
+            9,
+            28
+          ]
+        ],
+        "date-time": "2006-09-28T15:39:01Z",
+        "timestamp": 1159457941000
+      },
+      "page": "687-687",
+      "update-policy": "http://dx.doi.org/10.1063/aip-crossmark-policy-page",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How things work"
+      ],
+      "prefix": "10.1119",
+      "volume": "27",
+      "author": [
+        {
+          "given": "H. Richard",
+          "family": "Crane",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "Department of Physics, University of Michigan, Ann Arbor, MI 48109"
+            }
+          ]
+        }
+      ],
+      "member": "3",
+      "container-title": [
+        "The Physics Teacher"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/27/9/687/11899231/687_1_online.pdf",
+          "content-type": "application/pdf",
+          "content-version": "vor",
+          "intended-application": "syndication"
+        },
+        {
+          "URL": "https://pubs.aip.org/aapt/pte/article-pdf/27/9/687/11899231/687_1_online.pdf",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2023,
+            6,
+            30
+          ]
+        ],
+        "date-time": "2023-06-30T01:25:39Z",
+        "timestamp": 1688088339000
+      },
+      "score": 16.036894,
+      "resource": {
+        "primary": {
+          "URL": "https://pubs.aip.org/pte/article/27/9/687/269820/How-things-work"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1989,
+            12,
+            1
+          ]
+        ]
+      },
+      "references-count": 0,
+      "journal-issue": {
+        "issue": "9",
+        "published-print": {
+          "date-parts": [
+            [
+              1989,
+              12,
+              1
+            ]
+          ]
+        }
+      },
+      "URL": "https://doi.org/10.1119/1.2342917",
+      "ISSN": [
+        "0031-921X",
+        "1943-4928"
+      ],
+      "issn-type": [
+        {
+          "value": "0031-921X",
+          "type": "print"
+        },
+        {
+          "value": "1943-4928",
+          "type": "electronic"
+        }
+      ],
+      "published-other": {
+        "date-parts": [
+          [
+            1989,
+            12
+          ]
+        ]
+      },
+      "published": {
+        "date-parts": [
+          [
+            1989,
+            12,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            9
+          ]
+        ],
+        "date-time": "2024-05-09T08:47:59Z",
+        "timestamp": 1715244479750
+      },
+      "publisher-location": "New York, NY",
+      "reference-count": 0,
+      "publisher": "Springer Publishing Company",
+      "isbn-type": [
+        {
+          "value": "9780826108531",
+          "type": "print"
+        },
+        {
+          "value": "9780826108548",
+          "type": "print"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "DOI": "10.1891/9780826108548.0005",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2018,
+            6,
+            14
+          ]
+        ],
+        "date-time": "2018-06-14T17:42:33Z",
+        "timestamp": 1528998153000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Groups Work"
+      ],
+      "prefix": "10.1891",
+      "member": "793",
+      "container-title": [
+        "Facilitative Leadership in Social Work Practice"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://syndication.highwire.org/content/doi/10.1891/9780826108548.0005",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2018,
+            6,
+            14
+          ]
+        ],
+        "date-time": "2018-06-14T17:42:38Z",
+        "timestamp": 1528998158000
+      },
+      "score": 16.036894,
+      "resource": {
+        "primary": {
+          "URL": "http://connect.springerpub.com/lookup/doi/10.1891/9780826108548.0005"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            null
+          ]
+        ]
+      },
+      "ISBN": [
+        "9780826108531",
+        "9780826108548"
+      ],
+      "references-count": 0,
+      "alternative-id": [
+        "10.1891/9780826108548"
+      ],
+      "URL": "https://doi.org/10.1891/9780826108548.0005"
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            12
+          ]
+        ],
+        "date-time": "2024-05-12T05:55:27Z",
+        "timestamp": 1715493327031
+      },
+      "reference-count": 0,
+      "publisher": "Oxford University Press",
+      "isbn-type": [
+        {
+          "value": "9780190863289",
+          "type": "print"
+        },
+        {
+          "value": "9780197559871",
+          "type": "electronic"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            3
+          ]
+        ]
+      },
+      "abstract": "<p>We might expect the ground of vineyards to consist of bewildering permutations of elements, but because its composition is dominated by just eight of them and there are chemical restrictions on how they can combine, the number of common minerals is not huge. Even so, their names are not particularly well known, even those of the very minerals that make the ground we live on and the soils that vines grow in. Mineral names that might spring to mind are more likely to be those used in jewelry or that are commercially mined. Such gemstones and ore minerals are not widespread, but geological processes have concentrated them in certain parts of the Earth, and if we can locate these accumulations, it may be worthwhile to extract them for profit. The rocks and soils that mainly concern us here are composed of silicate minerals, and Chapter 3 is devoted to these workhorses. They are sometimes called the \u201crock-forming minerals,\u201d though there is an outstanding exception to this term: calcium carbonate, which makes the calcareous rocks. So in this chapter\u2019s survey of the kinds of nonsilicate minerals we may come across in vineyards, we will pay particular attention to the carbonates. But first, let\u2019s examine some fundamental concepts concerning the nature of minerals. As we saw in Chapter 1, minerals are made of ions bonded together through giving or sharing electrons. But to achieve this linkage, the ions cannot combine in some higgledy-piggledy fashion; rather, they have to organize themselves in a particular, symmetrical physical arrangement. It\u2019s a bit like the sight of soldiers on formal parade. We call the three-dimensional framework of ions a lattice, and it\u2019s this regular pattern that makes the material crystalline; it is a crystal. In other words, the pieces of mineral in a vineyard are crystalline. We may think of crystals as having the attractive, light- catching facets seen in gem shops and museums. Although this is a manifestation of the crystalline structure of the constituent ions, it is not what defines them as crystals. Consequently, minerals lying in a vineyard may be dull, shapeless chunks, but they are still crystals. </p>",
+      "DOI": "10.1093/oso/9780190863289.003.0007",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2020,
+            11,
+            10
+          ]
+        ],
+        "date-time": "2020-11-10T23:19:59Z",
+        "timestamp": 1605050399000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Minerals Work"
+      ],
+      "prefix": "10.1093",
+      "author": [
+        {
+          "given": "Alex",
+          "family": "Maltman",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "286",
+      "published-online": {
+        "date-parts": [
+          [
+            2020,
+            11,
+            12
+          ]
+        ]
+      },
+      "container-title": [
+        "Vineyards, Rocks, and Soils"
+      ],
+      "original-title": [
+        "How Minerals Work"
+      ],
+      "language": "en",
+      "deposited": {
+        "date-parts": [
+          [
+            2022,
+            8,
+            2
+          ]
+        ],
+        "date-time": "2022-08-02T21:22:15Z",
+        "timestamp": 1659475335000
+      },
+      "score": 16.036894,
+      "resource": {
+        "primary": {
+          "URL": "https://academic.oup.com/book/40999/chapter/349236781"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            3
+          ]
+        ]
+      },
+      "ISBN": [
+        "9780190863289",
+        "9780197559871"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.1093/oso/9780190863289.003.0007",
+      "published": {
+        "date-parts": [
+          [
+            2018,
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            25
+          ]
+        ],
+        "date-time": "2025-03-25T14:15:32Z",
+        "timestamp": 1742912132099,
+        "version": "3.40.3"
+      },
+      "publisher-location": "Berkeley, CA",
+      "reference-count": 0,
+      "publisher": "Apress",
+      "isbn-type": [
+        {
+          "type": "print",
+          "value": "9781484287507"
+        },
+        {
+          "type": "electronic",
+          "value": "9781484287514"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                19
+              ]
+            ],
+            "date-time": "2022-11-19T00:00:00Z",
+            "timestamp": 1668816000000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2022,
+                11,
+                19
+              ]
+            ],
+            "date-time": "2022-11-19T00:00:00Z",
+            "timestamp": 1668816000000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springer.com/tdm"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "DOI": "10.1007/978-1-4842-8751-4_5",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2022,
+            11,
+            18
+          ]
+        ],
+        "date-time": "2022-11-18T10:03:56Z",
+        "timestamp": 1668765836000
+      },
+      "page": "45-66",
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Computers Work"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "Jonathan",
+          "family": "Bartlett",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "297",
+      "published-online": {
+        "date-parts": [
+          [
+            2022,
+            11,
+            19
+          ]
+        ]
+      },
+      "container-title": [
+        "Programming for Absolute Beginners"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/978-1-4842-8751-4_5",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2022,
+            11,
+            18
+          ]
+        ],
+        "date-time": "2022-11-18T10:17:11Z",
+        "timestamp": 1668766631000
+      },
+      "score": 16.036894,
+      "resource": {
+        "primary": {
+          "URL": "https://link.springer.com/10.1007/978-1-4842-8751-4_5"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            11,
+            19
+          ]
+        ]
+      },
+      "ISBN": [
+        "9781484287507",
+        "9781484287514"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.1007/978-1-4842-8751-4_5",
+      "published": {
+        "date-parts": [
+          [
+            2022,
+            11,
+            19
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "19 November 2022",
+          "order": 1,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ChapterHistory",
+            "label": "Chapter History"
+          }
+        }
+      ]
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            15
+          ]
+        ],
+        "date-time": "2022-04-15T21:11:09Z",
+        "timestamp": 1650057069599
+      },
+      "publisher-location": "London",
+      "reference-count": 0,
+      "publisher": "Jack",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1919
+          ]
+        ]
+      },
+      "DOI": "10.5962/bhl.title.33578",
+      "type": "monograph",
+      "created": {
+        "date-parts": [
+          [
+            2011,
+            11,
+            22
+          ]
+        ],
+        "date-time": "2011-11-22T22:11:14Z",
+        "timestamp": 1321999874000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How animals work"
+      ],
+      "prefix": "10.5962",
+      "author": [
+        {
+          "given": "F. Martin",
+          "family": "Duncan",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "33859",
+      "deposited": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            15
+          ]
+        ],
+        "date-time": "2022-04-15T20:44:11Z",
+        "timestamp": 1650055451000
+      },
+      "score": 16.036743,
+      "resource": {
+        "primary": {
+          "URL": "https://www.biodiversitylibrary.org/bibliography/33578"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1919
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.5962/bhl.title.33578",
+      "published": {
+        "date-parts": [
+          [
+            1919
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2022,
+            4,
+            5
+          ]
+        ],
+        "date-time": "2022-04-05T09:46:15Z",
+        "timestamp": 1649151975995
+      },
+      "publisher-location": "London",
+      "reference-count": 0,
+      "publisher": "T. C. & E. C. Jack, ltd.,",
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            1918
+          ]
+        ]
+      },
+      "DOI": "10.5962/bhl.title.161348",
+      "type": "monograph",
+      "created": {
+        "date-parts": [
+          [
+            2019,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2019-09-01T05:00:28Z",
+        "timestamp": 1567314028000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How animals work,"
+      ],
+      "prefix": "10.5962",
+      "author": [
+        {
+          "given": "Francis Martin.",
+          "family": "Duncan",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "3444",
+      "deposited": {
+        "date-parts": [
+          [
+            2019,
+            9,
+            1
+          ]
+        ],
+        "date-time": "2019-09-01T05:00:28Z",
+        "timestamp": 1567314028000
+      },
+      "score": 16.036743,
+      "resource": {
+        "primary": {
+          "URL": "https://www.biodiversitylibrary.org/bibliography/161348"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            1918
+          ]
+        ]
+      },
+      "references-count": 0,
+      "URL": "https://doi.org/10.5962/bhl.title.161348",
+      "published": {
+        "date-parts": [
+          [
+            1918
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2025,
+            3,
+            27
+          ]
+        ],
+        "date-time": "2025-03-27T21:55:51Z",
+        "timestamp": 1743112551883,
+        "version": "3.40.3"
+      },
+      "publisher-location": "Berkeley, CA",
+      "reference-count": 0,
+      "publisher": "Apress",
+      "isbn-type": [
+        {
+          "type": "print",
+          "value": "9798868808043"
+        },
+        {
+          "type": "electronic",
+          "value": "9798868808050"
+        }
+      ],
+      "license": [
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "tdm",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        },
+        {
+          "start": {
+            "date-parts": [
+              [
+                2024,
+                1,
+                1
+              ]
+            ],
+            "date-time": "2024-01-01T00:00:00Z",
+            "timestamp": 1704067200000
+          },
+          "content-version": "vor",
+          "delay-in-days": 0,
+          "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+        }
+      ],
+      "content-domain": {
+        "domain": [
+          "link.springer.com"
+        ],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "DOI": "10.1007/979-8-8688-0805-0_4",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            1
+          ]
+        ],
+        "date-time": "2024-11-01T16:03:10Z",
+        "timestamp": 1730476990000
+      },
+      "page": "23-27",
+      "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Investors Work"
+      ],
+      "prefix": "10.1007",
+      "author": [
+        {
+          "given": "Richard",
+          "family": "Tierney",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "297",
+      "container-title": [
+        "Apress Pocket Guides",
+        "The Three Slide Pitch Deck"
+      ],
+      "language": "en",
+      "link": [
+        {
+          "URL": "https://link.springer.com/content/pdf/10.1007/979-8-8688-0805-0_4",
+          "content-type": "unspecified",
+          "content-version": "vor",
+          "intended-application": "similarity-checking"
+        }
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2025,
+            2,
+            6
+          ]
+        ],
+        "date-time": "2025-02-06T23:46:55Z",
+        "timestamp": 1738885615000
+      },
+      "score": 16.036743,
+      "resource": {
+        "primary": {
+          "URL": "https://link.springer.com/10.1007/979-8-8688-0805-0_4"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "ISBN": [
+        "9798868808043",
+        "9798868808050"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.1007/979-8-8688-0805-0_4",
+      "ISSN": [
+        "3004-927X",
+        "3004-9288"
+      ],
+      "issn-type": [
+        {
+          "type": "print",
+          "value": "3004-927X"
+        },
+        {
+          "type": "electronic",
+          "value": "3004-9288"
+        }
+      ],
+      "published": {
+        "date-parts": [
+          [
+            2024
+          ]
+        ]
+      },
+      "assertion": [
+        {
+          "value": "2 November 2024",
+          "order": 1,
+          "name": "first_online",
+          "label": "First Online",
+          "group": {
+            "name": "ChapterHistory",
+            "label": "Chapter History"
+          }
+        }
+      ]
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            4,
+            30
+          ]
+        ],
+        "date-time": "2024-04-30T09:53:24Z",
+        "timestamp": 1714470804002
+      },
+      "reference-count": 4,
+      "publisher": "Elsevier",
+      "isbn-type": [
+        {
+          "value": "9780240817385",
+          "type": "print"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2011
+          ]
+        ]
+      },
+      "DOI": "10.1016/b978-0-240-81738-5.00002-1",
+      "type": "book-chapter",
+      "created": {
+        "date-parts": [
+          [
+            2011,
+            7,
+            18
+          ]
+        ],
+        "date-time": "2011-07-18T22:19:23Z",
+        "timestamp": 1311027563000
+      },
+      "page": "27-37",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Loudspeakers Work"
+      ],
+      "prefix": "10.1016",
+      "author": [
+        {
+          "given": "Douglas",
+          "family": "Self",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "78",
+      "reference": [
+        {
+          "issue": "1",
+          "key": "10.1016/B978-0-240-81738-5.00002-1_ref2",
+          "first-page": "22",
+          "article-title": "Direct radiator loudspeaker enclosures",
+          "volume": "17",
+          "author": "Olson",
+          "year": "1969",
+          "journal-title": "JAES"
+        },
+        {
+          "key": "10.1016/B978-0-240-81738-5.00002-1_ref4",
+          "article-title": "Modulation Distortion in Loudspeakers",
+          "volume": "34",
+          "author": "Klipsch",
+          "year": "1968",
+          "journal-title": "AES Convention"
+        },
+        {
+          "key": "10.1016/B978-0-240-81738-5.00002-1_ref5",
+          "series-title": "Loudspeakers for Music Recording and Reproduction",
+          "author": "Newell",
+          "year": "2007"
+        },
+        {
+          "key": "10.1016/B978-0-240-81738-5.00002-1_ref6",
+          "series-title": "The Loudspeaker Design Cookbook",
+          "isbn-type": "print",
+          "author": "Dickason",
+          "year": "2006",
+          "ISBN": "http://id.crossref.org/isbn/1882580478"
+        }
+      ],
+      "container-title": [
+        "The Design of Active Crossovers"
+      ],
+      "language": "en",
+      "deposited": {
+        "date-parts": [
+          [
+            2018,
+            12,
+            1
+          ]
+        ],
+        "date-time": "2018-12-01T08:51:44Z",
+        "timestamp": 1543654304000
+      },
+      "score": 16.036743,
+      "resource": {
+        "primary": {
+          "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780240817385000021"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2011
+          ]
+        ]
+      },
+      "ISBN": [
+        "9780240817385"
+      ],
+      "references-count": 4,
+      "URL": "https://doi.org/10.1016/b978-0-240-81738-5.00002-1",
+      "published": {
+        "date-parts": [
+          [
+            2011
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            22
+          ]
+        ],
+        "date-time": "2024-03-22T01:20:54Z",
+        "timestamp": 1711070454014
+      },
+      "reference-count": 0,
+      "publisher": "Rowman & Littlefield Publishers",
+      "isbn-type": [
+        {
+          "value": "9781442221062",
+          "type": "print"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2012
+          ]
+        ]
+      },
+      "abstract": "<p>How Nonprofits Work looks at nonprofit organizations through a sociological lens, identifying characteristics that make some nonprofits successful and characteristics that cause challenges, focusing on nonprofts in the health services sector. The book opens with helpful background information about nonprofit organizations, then shares case studies that take readers more deeply into the challenges and successes of various organizations. Given the trials nonprofits face in the current economic climate, this timely book helps readers move beyond the good intentions in nonprofits to find successful practices.</p>",
+      "DOI": "10.5771/9781442221062",
+      "type": "monograph",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            21
+          ]
+        ],
+        "date-time": "2024-03-21T08:16:05Z",
+        "timestamp": 1711008965000
+      },
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Nonprofits Work"
+      ],
+      "prefix": "10.5771",
+      "author": [
+        {
+          "given": "Grace",
+          "family": "Budrys",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "3821",
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            21
+          ]
+        ],
+        "date-time": "2024-03-21T08:24:18Z",
+        "timestamp": 1711009458000
+      },
+      "score": 16.036743,
+      "resource": {
+        "primary": {
+          "URL": "https://www.nomos-elibrary.de/index.php?doi=10.5771/9781442221062"
+        }
+      },
+      "subtitle": [
+        "Case Studies in Nonprofit Organizations"
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2012
+          ]
+        ]
+      },
+      "ISBN": [
+        "9781442221062"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.5771/9781442221062",
+      "published": {
+        "date-parts": [
+          [
+            2012
+          ]
+        ]
+      }
+    },
+    {
+      "indexed": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            27
+          ]
+        ],
+        "date-time": "2024-11-27T05:35:29Z",
+        "timestamp": 1732685729893,
+        "version": "3.28.2"
+      },
+      "edition-number": "1",
+      "reference-count": 0,
+      "publisher": "ABC-CLIO, LLC",
+      "isbn-type": [
+        {
+          "type": "electronic",
+          "value": "9798216018957"
+        },
+        {
+          "type": "print",
+          "value": "9781610697231"
+        }
+      ],
+      "content-domain": {
+        "domain": [],
+        "crossmark-restriction": false
+      },
+      "published-print": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "DOI": "10.5040/9798216018957.ch-004",
+      "type": "other",
+      "created": {
+        "date-parts": [
+          [
+            2024,
+            3,
+            20
+          ]
+        ],
+        "date-time": "2024-03-20T12:23:41Z",
+        "timestamp": 1710937421000
+      },
+      "page": "65-76",
+      "source": "Crossref",
+      "is-referenced-by-count": 0,
+      "title": [
+        "How Steroids Work"
+      ],
+      "prefix": "10.5040",
+      "author": [
+        {
+          "given": "Tae Eun",
+          "family": "Park",
+          "sequence": "first",
+          "affiliation": []
+        }
+      ],
+      "member": "2984",
+      "container-title": [
+        "Steroids"
+      ],
+      "deposited": {
+        "date-parts": [
+          [
+            2024,
+            11,
+            26
+          ]
+        ],
+        "date-time": "2024-11-26T17:36:17Z",
+        "timestamp": 1732642577000
+      },
+      "score": 16.036743,
+      "resource": {
+        "primary": {
+          "URL": "https://www.bloomsburycollections.com/encyclopedia-chapter?docid=b-9798216018957&tocid=b-9798216018957-chapter4"
+        }
+      },
+      "issued": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      },
+      "ISBN": [
+        "9798216018957",
+        "9781610697231"
+      ],
+      "references-count": 0,
+      "URL": "https://doi.org/10.5040/9798216018957.ch-004",
+      "published": {
+        "date-parts": [
+          [
+            2017
+          ]
+        ]
+      }
+    }
+  ],
+  "items-per-page": 20,
+  "query": {
+    "start-index": 0,
+    "search-terms": null
+  }
+}

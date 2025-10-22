@@ -1,0 +1,32 @@
+# Core Python
+numpy
+pandas
+tqdm
+pathlib
+jsonlines
+
+# Embeddings and NLP
+sentence-transformers==2.7.0
+transformers
+torch
+faiss-cpu
+
+# Vector storage
+faiss-cpu
+
+# LLM API
+groq
+
+# PDF processing
+PyMuPDF
+pdfminer.six
+
+# Web/Streamlit interface
+streamlit==1.39.0
+
+# Data handling and utils
+requests
+beautifulsoup4
+
+# Optional: for semantic search integration
+scikit-learn
